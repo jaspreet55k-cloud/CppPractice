@@ -1,7 +1,7 @@
 #include"Student.h"
 Student::Student()
 {
-    name = "Jaspreet";
+    name = "John";
     age = 22;
 }
 void Student::display()
